@@ -1,0 +1,5 @@
+{
+  "name": "Reflective Self-Iteration Agent",
+  "description": "An interactive web application demonstrating the Reflective Self-Iteration (RSI) cognitive architecture. Users can chat with an AI agent, observe its evolving identity kernel, and see the lessons it learns from interactions.",
+  "requestFramePermissions": []
+}
